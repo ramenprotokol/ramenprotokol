@@ -15,7 +15,7 @@ I work where product, engineering, and AI systems meet: AI-assisted delivery, AI
 - **delivery-gate** (source private) — a CLI that gives a hard GO/NO-GO on a release: machine auto-checks plus a human-attested manifest. *Enforce.*
 - **[hallucination-hunter](https://github.com/ramenprotokol/hallucination-hunter)** — detect & score LLM hallucinations by groundedness; runs offline, no API key. *Measure.*
 - **[ai-delivery-engineering](https://github.com/ramenprotokol/ai-delivery-engineering)** — a playbook for shipping software reliably with AI-assisted workflows. *Methodology.*
-- **[field-lab](https://github.com/ramenprotokol/field-lab)** — the portfolio hub, live at **[field-lab.pages.dev](https://field-lab.pages.dev)**.
+- **[field-lab](https://github.com/ramenprotokol/field-lab)** — an earlier mission-control style site about AI-assisted delivery, live at **[field-lab.pages.dev](https://field-lab.pages.dev)**.
 - **CONTROL ROOM** (source private) — directs AI coding agents through a visible Scout → Builder → Verifier chain, gated by human approval at every step. Live demo: **[control-room-build-week-2026.pages.dev](https://control-room-build-week-2026.pages.dev/)**. Submitted to OpenAI Build Week 2026, Education track. *Supervise.*
 
 **Ten languages, ten small apps** — one small browser app per language, each one live, each README with its tests and limits.
@@ -31,7 +31,7 @@ I work where product, engineering, and AI systems meet: AI-assisted delivery, AI
 - **[stroke-order](https://github.com/ramenprotokol/stroke-order)** ([live](https://stroke-order-7cn.pages.dev)) · Kotlin/JS — write a kanji; order and direction checked stroke by stroke. *Write.*
 
 ### Find my work
-- 🌐 Website: **[field-lab.pages.dev](https://field-lab.pages.dev)**
+- 🌐 Portfolio: **[ramenprotokol.pages.dev](https://ramenprotokol.pages.dev)**
 - 📂 Pinned projects below.
 
 ---
